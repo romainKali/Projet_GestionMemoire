@@ -1,0 +1,9 @@
+PM  2   P PS NIL
+DC  4   DS NIL
+PE  1   P NIL
+PC  4   DC E NIL
+P   5   PC NIL
+DS  2   NIL
+E   3   DC DS NIL
+PS  3   DS PC NIL
+
